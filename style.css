@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    font-family: "Arial", sans-serif;
+    background: #faf5f4;
+    color: #333;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #9C2482;
+    padding: 15px 40px;
+    color: #fff;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+
+
+.phone {
+    background:#9C2482;
+    padding: 8px 15px;
+
+}
+
+.hero {
+    background: url(images/Rectangle\ 4.png);
+    height: 650px;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+    color: white;
+}
+
+.hero-text {
+    max-width: 450px;
+    color: #524848;
+
+}
+
+.hero-text h1 {
+    color: #9C2482;
+}
+
+.btn {
+    margin-top: 15px;
+    background: #9C2482;
+    border: none;
+    padding: 12px 30px;
+    color: white;
+    cursor: pointer;
+
+}
+
+.socials {
+    display: flex;
+    margin-top: 100px;
+    color: black;
+    font-size: 14px;
+    gap: 15px;
+}
+
+.about h2 {
+    color: #9C2482;
+}
+
+.about {
+    padding: 60px 40px;
+    background: #fff;
+    text-align: center;
+}
+
+.about-sec {
+    display: flex;
+    margin-top: 40px;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.about-img {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-text {
+    max-width: 400px;
+    text-align: left;
+}
+
+.btn2 {
+    margin-top: 20px;
+    background: #9C2482;
+    color: #fff;
+    border: none;
+    padding: 10px 28px;
+    cursor: pointer;
+
+}
+
+.We {
+    text-align: center;
+    padding: 60px 40px;
+    background-color: #fff;
+}
+
+.We-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #9C2482;
+    margin-bottom: 40px;
+}
+
+.We-icons {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 40px;
+
+}
+
+
+.We-item img {
+    height: 50px;
+    margin-bottom: 20px;
+}
+
+.We-item h3 {
+    font-size: 18px;
+    color: #4d4d4d;
+    margin-bottom: 15px;
+}
